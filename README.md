@@ -10,3 +10,5 @@ Repositorio de actividades, talleres y evidencias de la competencia Evaluar requ
 - [Taller 6](taller6/00_Taller6.md): Tablas de verdad y operadores lógicos
 
 Las versiones en Word y PDF de cada taller están en la carpeta [exportaciones](exportaciones/).
+
+https://github.com/diehercasvan/Programming_logic/blob/main/Algorithms/PARCIALES%20%E2%80%94%20120%20MIN.md
